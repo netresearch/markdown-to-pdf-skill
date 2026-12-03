@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
 # markdown-to-pdf-skill
 
@@ -85,3 +85,5 @@ Checks that run on every pull request here: Skill Validation (`lint.yml`: skill 
 ## License
 
 Code: MIT. Documentation/content: CC-BY-SA-4.0. See `LICENSE-MIT` and `LICENSE-CC-BY-SA-4.0`.
+
+Copyright (c) 2025-2026 [Lufox Digital GmbH](https://www.lufox.de/)
