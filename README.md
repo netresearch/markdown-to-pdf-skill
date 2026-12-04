@@ -31,7 +31,7 @@ npm install --save-dev \
   github:netresearch/markdown-to-pdf-skill
 ```
 
-Requires [@netresearch/agent-skill-coordinator](https://github.com/netresearch/node-agent-skill-coordinator), which discovers the skill in `node_modules` and registers it in `AGENTS.md` via a `postinstall` hook. For pnpm, also allowlist the coordinator's postinstall:
+Requires [@netresearch/agent-skill-coordinator](https://github.com/lufox-digital/node-agent-skill-coordinator), which discovers the skill in `node_modules` and registers it in `AGENTS.md` via a `postinstall` hook. For pnpm, also allowlist the coordinator's postinstall:
 
 ```json
 {
@@ -64,7 +64,7 @@ Pass your own brand stylesheet via `--css`.
 
 ## Security
 
-[docs/SECURITY-ASSURANCE.md](docs/SECURITY-ASSURANCE.md) describes the trust boundaries, which resources a conversion may load, the checks that enforce this, and what you cannot expect from the converter. Report vulnerabilities as described in the organisation's [security policy](https://github.com/netresearch/.github/blob/main/SECURITY.md).
+[docs/SECURITY-ASSURANCE.md](docs/SECURITY-ASSURANCE.md) describes the trust boundaries, which resources a conversion may load, the checks that enforce this, and what you cannot expect from the converter. Report vulnerabilities as described in the organisation's [security policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md).
 
 ## Dependencies
 
@@ -74,13 +74,13 @@ Pass your own brand stylesheet via `--css`.
 
 ## Governance and policies
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): who decides, how changes are accepted and how disputes are resolved.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and excluded work for the coming year.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and exceptions for vulnerability and static-analysis findings.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md): who holds admin and write access to this repository.
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md): who decides, how changes are accepted and how disputes are resolved.
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md): planned and excluded work for the coming year.
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and exceptions for vulnerability and static-analysis findings.
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md): who holds admin and write access to this repository.
 
-Checks that run on every pull request here: Skill Validation (`lint.yml`: skill structure, markdownlint, yamllint, actionlint, JSON syntax, ShellCheck at `style`, ruff), Eval Validation (`eval-validate.yml`), Harness Verification (`harness-verify.yml`: `AGENTS.md` exists, has at most 150 lines and links only to existing files), the convert.py smoke test (`smoke-test.yml`), Security (`security.yml`: Betterleaks secret scanning, zizmor on the workflow files, Dependency Review, Composer Audit with Opengrep through `netresearch/typo3-ci-workflows`, and CodeQL analysis of the Python and GitHub Actions code; the [organisation rule](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast) sets what fails a pull request), Template drift (`check-template-drift.yml`: fails when a file governed by the `skill` template of `netresearch/.github` differs from it; `.github/template.yaml` records the template and the intentional drift, `lint.yml` and `release.yml`), and SonarCloud, the DCO sign-off check and the CodeRabbit review status, which are configured outside this repository's workflows. Security, Harness Verification and Template drift run only on pull requests to `main` or `master`. `labeler.yml` labels pull requests from `.github/labeler.yml`, and for dependency-update pull requests, auto-merge (`auto-merge-deps.yml`) also runs. The OpenSSF Scorecard workflow (`scorecard.yml`) runs on pushes to `main` and `master` and weekly, not on pull requests.
+Checks that run on every pull request here: Skill Validation (`lint.yml`: skill structure, markdownlint, yamllint, actionlint, JSON syntax, ShellCheck at `style`, ruff), Eval Validation (`eval-validate.yml`), Harness Verification (`harness-verify.yml`: `AGENTS.md` exists, has at most 150 lines and links only to existing files), the convert.py smoke test (`smoke-test.yml`), Security (`security.yml`: Betterleaks secret scanning, zizmor on the workflow files, Dependency Review, Composer Audit with Opengrep through `netresearch/typo3-ci-workflows`, and CodeQL analysis of the Python and GitHub Actions code; the [organisation rule](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast) sets what fails a pull request), Template drift (`check-template-drift.yml`: fails when a file governed by the `skill` template of `netresearch/.github` differs from it; `.github/template.yaml` records the template and the intentional drift, `lint.yml` and `release.yml`), and SonarCloud, the DCO sign-off check and the CodeRabbit review status, which are configured outside this repository's workflows. Security, Harness Verification and Template drift run only on pull requests to `main` or `master`. `labeler.yml` labels pull requests from `.github/labeler.yml`, and for dependency-update pull requests, auto-merge (`auto-merge-deps.yml`) also runs. The OpenSSF Scorecard workflow (`scorecard.yml`) runs on pushes to `main` and `master` and weekly, not on pull requests.
 
 ## License
 

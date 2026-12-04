@@ -17,7 +17,7 @@
         "ai-agent-skill": "skills/markdown-to-pdf/SKILL.md"
     },
     "support": {
-        "issues": "https://github.com/netresearch/markdown-to-pdf-skill/issues",
-        "source": "https://github.com/netresearch/markdown-to-pdf-skill"
+        "issues": "https://github.com/lufox-digital/markdown-to-pdf-skill/issues",
+        "source": "https://github.com/lufox-digital/markdown-to-pdf-skill"
     }
 }
