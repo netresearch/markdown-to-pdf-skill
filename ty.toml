@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: MIT
+# SPDX-FileCopyrightText: Lufox Digital GmbH
+
+# ty type-checker configuration. The shared skill-repo-skill validate
+# workflow runs `uvx ty check` without installing the converter's
+# dependencies, which live in the inline script metadata of
+# skills/markdown-to-pdf/scripts/convert.py and are resolved by uv at run time.
+
+[environment]
+# Matches requires-python in the inline script metadata of convert.py.
+python-version = "3.11"
+
+[analysis]
+# Third-party modules of convert.py, not installed where the type check runs.
+allowed-unresolved-imports = ["markdown", "weasyprint", "weasyprint.urls"]
