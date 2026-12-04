@@ -6,7 +6,7 @@
     "name": "Lufox Digital GmbH",
     "url": "https://www.lufox.de/"
   },
-  "repository": "https://github.com/netresearch/markdown-to-pdf-skill",
+  "repository": "https://github.com/lufox-digital/markdown-to-pdf-skill",
   "license": "(MIT AND CC-BY-SA-4.0)",
   "keywords": [
     "agentic-skill",
@@ -17,8 +17,8 @@
     "export"
   ],
   "support": {
-    "issues": "https://github.com/netresearch/markdown-to-pdf-skill/issues",
-    "source": "https://github.com/netresearch/markdown-to-pdf-skill"
+    "issues": "https://github.com/lufox-digital/markdown-to-pdf-skill/issues",
+    "source": "https://github.com/lufox-digital/markdown-to-pdf-skill"
   },
   "skills": [
     "./skills/markdown-to-pdf"

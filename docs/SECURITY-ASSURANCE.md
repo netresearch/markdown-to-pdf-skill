@@ -3,7 +3,7 @@
 
 # Security assurance case
 
-This document states what `markdown-to-pdf-skill` does to keep a conversion safe, what it does not do, and where each claim can be checked. Vulnerabilities are reported through the process in the organisation's [security policy](https://github.com/netresearch/.github/blob/main/SECURITY.md).
+This document states what `markdown-to-pdf-skill` does to keep a conversion safe, what it does not do, and where each claim can be checked. Vulnerabilities are reported through the process in the organisation's [security policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md).
 
 ## What the project ships
 
