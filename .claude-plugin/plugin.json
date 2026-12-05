@@ -16,10 +16,6 @@
     "document",
     "export"
   ],
-  "support": {
-    "issues": "https://github.com/lufox-digital/markdown-to-pdf-skill/issues",
-    "source": "https://github.com/lufox-digital/markdown-to-pdf-skill"
-  },
   "skills": [
     "./skills/markdown-to-pdf"
   ]
